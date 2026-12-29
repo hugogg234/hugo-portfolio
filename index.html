@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080811">
+
+    <meta name="description" content="Hugo — músico, professor de bateria e estudante de Ciência da Computação.">
+
+    <title>HUGO. | Música & Tecnologia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <canvas id="particles"></canvas>
+
+    <header class="header">
+        <a href="#inicio" class="logo">HUGO<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#trajetoria">Trajetória</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato" class="menu-contact">Contato ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-content reveal">
+
+                <div class="availability">
+                    <span class="pulse"></span>
+                    MÚSICA · TECNOLOGIA · CRIATIVIDADE
+                </div>
+
+                <p class="hero-intro">OLÁ, EU SOU</p>
+
+                <h1>HUGO<span>.</span></h1>
+
+                <h2>
+                    Criatividade que<br>
+                    conecta <span id="changingWord">música.</span>
+                </h2>
+
+                <p class="hero-description">
+                    Músico, professor de bateria e estudante de
+                    Ciência da Computação. Unindo arte, conhecimento
+                    e tecnologia para criar novas experiências.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#sobre" class="btn btn-primary">
+                        Conheça minha história <span>↗</span>
+                    </a>
+
+                    <a href="#projetos" class="btn btn-outline">
+                        Ver projetos
+                    </a>
+                </div>
+
+                <div class="hero-social">
+                    <span>EXPLORANDO NOVAS POSSIBILIDADES</span>
+                    <div class="social-line"></div>
+                </div>
+
+            </div>
+
+            <div class="hero-visual reveal">
+
+                <div class="visual-top">
+                    <span>3D INTERACTIVE EXPERIENCE</span>
+                    <span class="live-dot">● LIVE</span>
+                </div>
+
+                <div id="drum-container">
+                    <div class="loading-3d">
+                        INICIALIZANDO EXPERIÊNCIA 3D...
+                    </div>
+                </div>
+
+                <div class="visual-bottom">
+                    <span>HUGO / DRUMMER</span>
+                    <span>DRAG TO ROTATE ↗</span>
+                </div>
+
+                <div class="visual-decoration">H</div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span></span> ROLE PARA EXPLORAR
+            </div>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="section about" id="sobre">
+
+            <div class="section-heading reveal">
+                <span class="section-label">// 01 — SOBRE MIM</span>
+                <h2>Prazer,<br>sou <span>Hugo.</span></h2>
+            </div>
+
+            <div class="about-content reveal">
+
+                <div class="about-photo">
+                    <img src="assets/hugo.jpg"
+                         alt="Fotografia de Hugo"
+                         onerror="this.style.display='none'">
+
+                    <div class="photo-placeholder">
+                        <span>H.</span>
+                        <small>SUA FOTOGRAFIA AQUI</small>
+                    </div>
+
+                    <div class="photo-caption">CRIATIVIDADE EM MOVIMENTO.</div>
+                </div>
+
+                <div class="about-text">
+
+                    <span class="small-tag">UM POUCO DA MINHA HISTÓRIA</span>
+
+                    <h3>Entre a música e a tecnologia, sempre buscando evoluir.</h3>
+
+                    <p>
+                        Sou Hugo, músico, professor de bateria e estudante
+                        de Ciência da Computação. Minha caminhada é
+                        construída através da dedicação à música,
+                        à educação e ao universo tecnológico.
+                    </p>
+
+                    <p>
+                        São 13 anos de experiência musical, com trajetória
+                        na bateria e na percussão. Atualmente, também
+                        compartilho conhecimentos como professor de bateria.
+                    </p>
+
+                    <p>
+                        Acredito que criatividade e conhecimento podem
+                        transformar ideias em experiências reais.
+                    </p>
+
+                    <a href="#contato" class="text-link">
+                        Vamos conversar <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="stats reveal">
+                <div class="stat">
+                    <strong>13<span>+</span></strong>
+                    <small>ANOS NA MÚSICA</small>
+                </div>
+
+                <div class="stat">
+                    <strong>01</strong>
+                    <small>PAIXÃO PELA TECNOLOGIA</small>
+                </div>
+
+                <div class="stat">
+                    <strong>∞</strong>
+                    <small>VONTADE DE APRENDER</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="section skills" id="habilidades">
+
+            <div class="section-heading reveal">
+                <span class="section-label">// 02 — MINHAS ÁREAS</span>
+                <h2>O que me<br><span>movimenta.</span></h2>
+            </div>
+
+            <div class="skill-grid">
+
+                <article class="skill-card reveal">
+                    <div class="skill-icon">🥁</div>
+                    <span class="card-number">01 / MUSIC</span>
+                    <h3>Música</h3>
+                    <p>
+                        Bateria, percussão, leitura musical,
+                        técnica, ritmo e prática em conjunto.
+                    </p>
+                    <div class="card-line"></div>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="skill-icon">💻</div>
+                    <span class="card-number">02 / TECHNOLOGY</span>
+                    <h3>Tecnologia</h3>
+                    <p>
+                        Informática, computadores, sistemas
+                        e desenvolvimento de experiências digitais.
+                    </p>
+                    <div class="card-line"></div>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="skill-icon">🎓</div>
+                    <span class="card-number">03 / EDUCATION</span>
+                    <h3>Educação</h3>
+                    <p>
+                        Ensino de bateria, orientação musical
+                        e acompanhamento de estudantes.
+                    </p>
+                    <div class="card-line"></div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- TRAJETÓRIA -->
+        <section class="section journey" id="trajetoria">
+
+            <div class="section-heading reveal">
+                <span class="section-label">// 03 — EXPERIÊNCIA</span>
+                <h2>Minha<br><span>trajetória.</span></h2>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-category">FORMAÇÃO MUSICAL</span>
+                    <h3>Escola de Música JMDM</h3>
+                    <p>
+                        Desenvolvimento musical, aprendizado de
+                        bateria e construção de uma trajetória
+                        dedicada à música.
+                    </p>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-category">ATUAÇÃO MUSICAL</span>
+                    <h3>Orquestra Tarumã</h3>
+                    <p>
+                        Experiência musical e participação
+                        nas atividades da orquestra.
+                    </p>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-category">EDUCAÇÃO MUSICAL</span>
+                    <h3>Professor de bateria</h3>
+                    <p>
+                        Compartilhando conhecimentos, orientando
+                        alunos e incentivando o desenvolvimento musical.
+                    </p>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-category">NOVOS DESAFIOS</span>
+                    <h3>Ciência da Computação</h3>
+                    <p>
+                        Explorando programação, tecnologia
+                        e possibilidades de criação digital.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="section projects" id="projetos">
+
+            <div class="section-heading reveal">
+                <span class="section-label">// 04 — MEU UNIVERSO</span>
+                <h2>Experiências e<br><span>projetos.</span></h2>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card reveal">
+                    <div class="project-visual music-visual">
+                        <span>01</span>
+                        <div class="project-symbol">🥁</div>
+                        <small>MUSIC EXPERIENCE</small>
+                    </div>
+                    <div class="project-info">
+                        <h3>Universo musical</h3>
+                        <p>Performance, bateria e percussão.</p>
+                        <span class="project-type">MÚSICA</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-visual tech-visual">
+                        <span>02</span>
+                        <div class="project-symbol">&lt;/&gt;</div>
+                        <small>DIGITAL CREATION</small>
+                    </div>
+                    <div class="project-info">
+                        <h3>Desenvolvimento web</h3>
+                        <p>Explorando interfaces e experiências digitais.</p>
+                        <span class="project-type">TECNOLOGIA</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-visual education-visual">
+                        <span>03</span>
+                        <div class="project-symbol">✦</div>
+                        <small>MUSIC EDUCATION</small>
+                    </div>
+                    <div class="project-info">
+                        <h3>Educação musical</h3>
+                        <p>Ensino e desenvolvimento de estudantes.</p>
+                        <span class="project-type">EDUCAÇÃO</span>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+        <section class="section contact" id="contato">
+
+            <div class="contact-box reveal">
+
+                <span class="section-label">// 05 — CONTATO</span>
+
+                <h2>Vamos criar<br>algo <span>incrível?</span></h2>
+
+                <p>
+                    Estou aberto a novas ideias, projetos,
+                    aprendizados e oportunidades.
+                </p>
+
+                <a href="mailto:SEUEMAIL@EXEMPLO.COM"
+                   class="btn btn-primary">
+                    Enviar um e-mail ↗
+                </a>
+
+                <div class="contact-decoration">HUGO.</div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#inicio" class="logo">HUGO<span>.</span></a>
+        <p>© 2026 HUGO. TODOS OS DIREITOS RESERVADOS.</p>
+        <a href="#inicio" class="back-top">VOLTAR AO TOPO ↑</a>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
